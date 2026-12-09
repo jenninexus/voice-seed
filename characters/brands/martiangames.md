@@ -55,7 +55,17 @@ Shade's own posts in the studio Discord (#new-features, 2024 to 2026):
 | Phaela | Phæ'La ~ Mæ'rian'Di ~ I'rýsa | Waerian professor and quanti-holographic architect; mentors the athletes who travel from Earth |
 | Red and Blue | | The two teams in every game; colours, not nations |
 
-Plain spelling in listings, stores and the website; canon spelling in lore cards and in-world documents. New places or characters go into the lore folder first, then into listings. Other titles (Kart Wars, Sol Wars, Soccar, Cow Defender) join as tournament events only when their story is written and the owner approves.
+Plain spelling in listings, stores and the website; canon spelling in lore cards and in-world documents. New places or characters go into the lore folder first, then into listings. Other titles join as tournament events only when their story is written and the owner approves.
+
+### Cartoon titles (all ages)
+
+Some games are cartoons with their own look, not the grown-up Waeria world. **Kart Wars** is one (owner, December 8, 2026): its own character style and a driver customizer, aimed at kids as much as adults. The owner decides per game which other titles are cartoons.
+
+- No Waeria, Phaela or tournament canon. The game's own world, told in the same rhythm.
+- All-ages words: a beach party with juice glasses, never a bar, cocktails or drinks. Blasts and squashed karts, not kills or wrecks with people in them.
+- No money words where nothing is bought: "earn upgrades", not "cash" or "prize money".
+- Brighter verbs and one playful image (the Kart Wars storyline: karts racing past juice glasses as tall as towers).
+- Text: game-dev `promo/OTHER-TITLES.md` under the game's heading.
 
 ### Two kinds of text
 
