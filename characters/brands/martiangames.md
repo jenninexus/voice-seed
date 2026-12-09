@@ -5,6 +5,7 @@
 
 | Register | Path |
 |---|---|
+| **studioLore** (game descriptions, storylines, lore) | [`martiangames-lore.md`](martiangames-lore.md) |
 | socialMarketing | `socials/content/martiangames/format-manifest.json` |
 | botGreeter | `{bot}/content/greeting.md` |
 | studioResumeCapabilities | pdf-designer `profiles/studio-resume.json#voice` |

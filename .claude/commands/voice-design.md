@@ -83,6 +83,7 @@ Aliases: `marketing` → `social`, `resume`/`cover` → `application`, `person` 
 |---|---|---|
 | Personality, contrast, emoji prefs | `character` | pdf-designer `users/<id>.json` → `#characterVoice` |
 | Résumé / cover letter wording | `application` | vault `#voice` (+ optional `#mission`) |
+| Game description, storyline, IGDB or store text, wiki lore | `studioLore` | `characters/brands/martiangames-lore.md` |
 | Patreon / Discord / news drafts | `socialMarketing` | `socials/content/<brand>/format-manifest.json` |
 | Join greeter copy | `botGreeter` | `{bot}/content/greeting.md` |
 | Embed chrome / emoji IDs | `discordVisual` | `{bot}/docs/STYLE-SPEC.md` + `assets.json` |

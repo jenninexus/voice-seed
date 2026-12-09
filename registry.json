@@ -32,6 +32,12 @@
       "ssotPattern": "pdf-designer/profiles/studio-resume.json#voice",
       "gamesFocus": "pdf-designer/profiles/martian-resume.json#focusPath"
     },
+    "studioLore": {
+      "purpose": "Studio storyteller: game descriptions, storylines, store and IGDB text, wiki lore, lore cards",
+      "ssotPattern": "characters/brands/martiangames-lore.md",
+      "text": "game-dev/games/<id>/PROMO.md + STORY.md; martiangames/storage/docs/games/lore/",
+      "notThese": ["socialMarketing posts", "studio resume", "bot greeter", "Gub"]
+    },
     "socialMarketing": {
       "purpose": "Patreon / Discord / news brand posts",
       "ssotPattern": "socials/content/<brand>/format-manifest.json"
