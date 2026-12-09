@@ -5,6 +5,25 @@
 
 > Public-safe overview. **Deep edit** → private pdf-designer SSOTs (gitignored).
 
+## Authoring voice: categories
+
+Pick the category first. Every row is written voice; the spoken voice is at the end and rarely used.
+
+| Category | Use it for | Register | Edit here |
+|---|---|---|---|
+| **Professional: résumé, cover letter** | Job and contract applications | `application` | pdf-designer `vaults/jenni.json#voice` |
+| **Professional: LinkedIn** | Network and hiring replies | `professionalNetwork` | `private/studio-voice.md` § LinkedIn |
+| **Professional: formal email** | Landlord, bank, utility, agency, legal, medical | `emailFormal` | `private/studio-voice.md` § formal correspondence |
+| **Creator: brand collabs** | Collab, rates, media kit, gifted product | `creatorCollab` | `private/studio-voice.md` § creator collab |
+| **Social: as herself** | Discord, Patreon, X posts with her face | `socialMarketing` | `socials/content/jenninexus/format-manifest.json` + [Social posting style](#social-posting-style-discord--patreon--x) |
+| **Social: studio posts** | Martian Games news posted by Jenni | `socialStudio` | `socials/content/martiangames/format-manifest.json` ([studio card](../brands/martiangames.md)) |
+| **Personal** | Family and friends email, DMs, casual Discord | `character` | pdf-designer `users/jenni.json#characterVoice` (signature slot `personal-short`) |
+| **Work platforms: Handshake** | Task authoring, reviewer replies | `technicalAuthorship` | Handshake hub `Voice/jenni-handshake.md` (`/h-jenni`), never this repo |
+
+Which account and signature for any email: [Email surfaces](#email-surfaces) and [`docs/EMAIL-VOICE.md`](../../docs/EMAIL-VOICE.md).
+
+---
+
 ---
 
 ## Personality (summary)
@@ -38,15 +57,9 @@ Register: **`socialMarketing`**. Prose SSOT: `socials/content/jenninexus/format-
 
 ---
 
-## House style: no em dashes, no AI tells
+## House style
 
-This applies to every Jenni register: Discord, Patreon, X, site copy, bot greetings, and applications.
-
-- Never use an em dash. Use a comma, a colon, a period, or parentheses. Hyphens stay in compound words.
-- Avoid AI stock phrasing: delve, seamless, leverage, unlock, elevate, robust, pivotal, landscape, realm, testament, foster, underscore, meticulous, intricate, vibrant, bustling, profound, myriad, plethora, embark, journey, game-changer, cutting-edge, state-of-the-art, revolutionize, empower, supercharge, unleash, world of, it's worth noting, in conclusion.
-- Avoid the "not just X, it's Y" frame, decorative tricolons, and three-item lists used only for rhythm.
-- Prefer a plain verb and a concrete noun. Say what shipped, who it helps, and what happens next.
-- Quoted source text and code keep their original punctuation.
+The house rules (no em dashes, no AI stock words, no "not just X" frame) live once in `/voice-design` § House style hard rules and apply to every category above.
 
 ---
 
@@ -110,7 +123,7 @@ Full contrast block → `characterVoice.contrastWithPartner` in the person file.
 
 ---
 
-## Spoken voice (brief)
+## Audio voice (spoken; rarely used)
 
 bright, warm mezzo · quick but clear · smiles through the opener · performer's ease · no uptalk, no hard sell
 Tool profile: jenni-designed

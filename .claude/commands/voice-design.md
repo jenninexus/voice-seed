@@ -15,6 +15,18 @@ apply its extra subcommands. A public clone has no such file; skip this line.
 
 **Protocol hub:** [`docs/PROTOCOL.md`](../../docs/PROTOCOL.md).
 
+## Start here: three voice cards
+
+Authoring (written) voice is the everyday job. Spoken voice (TTS, cloning) is rare and sits at the end of each card.
+
+| Who is speaking | Card | Its categories |
+|---|---|---|
+| Jenni | [`characters/humans/jenni.md`](../../characters/humans/jenni.md) | Professional (résumé, LinkedIn, formal email) · Creator collab · Social as herself · Studio posts · Personal · Handshake |
+| Shade | [`characters/humans/shade.md`](../../characters/humans/shade.md) | Professional (résumé, LinkedIn, investor) · Studio dev-log · Lore · Personal · Handshake |
+| The studio | [`characters/brands/martiangames.md`](../../characters/brands/martiangames.md) | Games studio (dev and publishing) · Engineering studio (Synagen, tools) · Lore (game descriptions, storylines, IGDB) · Greeter · Player triage |
+
+Open the card, pick the category row, edit the file that row names. The register tables below are the same map by register id.
+
 ## Quick answer — socials drafts?
 
 **Yes — for routing, not as the prose file.**
@@ -83,7 +95,7 @@ Aliases: `marketing` → `social`, `resume`/`cover` → `application`, `person` 
 |---|---|---|
 | Personality, contrast, emoji prefs | `character` | pdf-designer `users/<id>.json` → `#characterVoice` |
 | Résumé / cover letter wording | `application` | vault `#voice` (+ optional `#mission`) |
-| Game description, storyline, IGDB or store text, wiki lore | `studioLore` | `characters/brands/martiangames-lore.md` |
+| Game description, storyline, IGDB or store text, wiki lore | `studioLore` | `characters/brands/martiangames.md#lore-the-studio-storyteller` |
 | Patreon / Discord / news drafts | `socialMarketing` | `socials/content/<brand>/format-manifest.json` |
 | Join greeter copy | `botGreeter` | `{bot}/content/greeting.md` |
 | Embed chrome / emoji IDs | `discordVisual` | `{bot}/docs/STYLE-SPEC.md` + `assets.json` |

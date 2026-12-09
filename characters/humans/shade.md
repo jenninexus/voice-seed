@@ -5,6 +5,22 @@
 
 > Public-safe overview. **Deep edit** → private pdf-designer SSOTs (gitignored).
 
+## Authoring voice: categories
+
+Pick the category first. Every row is written voice; the spoken voice is at the end and rarely used.
+
+| Category | Use it for | Register | Edit here |
+|---|---|---|---|
+| **Professional: résumé, cover letter** | Applications (default track AI) | `application` (+ `mission`) | pdf-designer `vaults/shade.json#voice`, `#mission` |
+| **Professional: LinkedIn** | Network replies as Shade Muse | `professionalNetwork` | `private/studio-voice.md` § LinkedIn |
+| **Professional: investor** | Fund, VC and grant letters | `investorSpeech` | `private/studio-voice.md` § Shade |
+| **Studio dev-log** | Engine and game progress posts in Discord with her face | `socialMarketing` (studio) | `socials/content/martiangames/format-manifest.json` ([studio card](../brands/martiangames.md), Engineering or Games category) |
+| **Lore** | In-world posts, character canon (Phaela, Waeria) | `studioLore` | [studio card § Lore](../brands/martiangames.md#lore-the-studio-storyteller) |
+| **Personal** | Family and friends, casual Discord | `character` | pdf-designer `users/shade.json#characterVoice` |
+| **Work platforms: Handshake** | Task authoring, reviewer replies | `technicalAuthorship` | Handshake hub `Voice/shade-handshake.md`, never this repo |
+
+---
+
 ---
 
 ## Personality (summary)
@@ -55,7 +71,7 @@ founder's work or turn an individual candidacy into an ambiguous studio pitch.
 
 ---
 
-## Spoken voice (brief)
+## Audio voice (spoken; rarely used)
 
 calm, low and assured · unhurried, precise consonants · lets a technical term land, then pauses · warm, never salesy
 Tool profile: shade-designed

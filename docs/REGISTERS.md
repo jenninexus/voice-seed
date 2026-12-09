@@ -14,7 +14,7 @@ a résumé, or a cover letter starts sounding like Patreon.
 | `character` | Personality, partner contrast, emoji prefs, register pointers | Person | pdf-designer `users/<user>.json#characterVoice` | same |
 | `mission` | Owner research / life’s-work spine | Person | pdf-designer vault `#mission` (optional) | [`../characters/humans/shade.md`](../characters/humans/shade.md) |
 | `studioResume` | Studio capability **or** games applications | Studio “we” | `studio-resume.json` · `martian-resume.json` | [`../characters/brands/martiangames.md`](../characters/brands/martiangames.md) |
-| `studioLore` | Game descriptions, storylines, store and IGDB text, wiki lore | Third-person narrator | [`../characters/brands/martiangames-lore.md`](../characters/brands/martiangames-lore.md) (owns the register) | [`../characters/brands/martiangames.md`](../characters/brands/martiangames.md) |
+| `studioLore` | Game descriptions, storylines, store and IGDB text, wiki lore | Third-person narrator | [`../characters/brands/martiangames.md#lore-the-studio-storyteller`](../characters/brands/martiangames.md#lore-the-studio-storyteller) (§ Lore owns the register) | [`../characters/brands/martiangames.md`](../characters/brands/martiangames.md) |
 | `socialMarketing` | Patreon / Discord brand posts | Brand or creator | socials `content/<brand>/format-manifest.json` | [`../characters/brands/`](../characters/brands/) |
 | `botGreeter` | Join-welcome embed **prose** | App bot face | `{bot}/content/greeting.md` | [`../characters/bots/`](../characters/bots/) |
 | `discordVisual` | Bot embed chrome, custom emoji IDs, layout | Brand UI | `{bot}/docs/STYLE-SPEC.md` + `resources/assets.json` | brand / bots cards |
