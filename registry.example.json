@@ -1,0 +1,59 @@
+{
+  "_meta": {
+    "description": "Example voice map. Copy to registry.json (gitignored) and point it at your own files.",
+    "bots": ["my-bot"],
+    "check": "node scripts/check-registry.mjs"
+  },
+  "registers": {
+    "character": { "purpose": "Who a person is", "ssotPattern": "pdf-designer/users/<user>.json#characterVoice" },
+    "application": { "purpose": "Résumés and cover letters", "ssotPattern": "pdf-designer/vaults/<user>.json#voice" },
+    "socialMarketing": { "purpose": "Patreon, Discord and news posts", "ssotPattern": "socials/content/<brand>/format-manifest.json" },
+    "botGreeter": { "purpose": "Welcome message", "ssotPattern": "{bot}/content/greeting.md" },
+    "discordVisual": { "purpose": "Embed colors, emoji and layout, not words", "ssotPattern": "{bot}/docs/STYLE-SPEC.md" },
+    "agencyAudit": { "purpose": "An AI agent's report personality", "ssotPattern": "agency/agents/<Name>.md" },
+    "agencyStudioShared": { "purpose": "What every agent shares", "ssotPattern": "agency/docs/STUDIO-VOICE.md" },
+    "agencyDiscordChat": { "purpose": "How an agent chats on Discord", "ssotPattern": "{bot}/resources/agency-profiles.json" },
+    "supportChat": { "purpose": "Public support replies", "ssotPattern": "characters/ops.example.md" }
+  },
+  "characters": [
+    {
+      "id": "alex",
+      "family": "human",
+      "displayName": "Alex (example)",
+      "card": "characters/human.example.md",
+      "registers": {
+        "character": "pdf-designer/users/<user>.json#characterVoice",
+        "application": "pdf-designer/vaults/<user>.json#voice"
+      },
+      "notThese": ["agency agents", "brand we"]
+    },
+    {
+      "id": "my-brand",
+      "family": "brand",
+      "displayName": "My Brand (example)",
+      "card": "characters/brand.example.md",
+      "registers": {
+        "socialMarketing": "socials/content/<brand>/format-manifest.json",
+        "botGreeter": "{bot}/content/greeting.md"
+      },
+      "notThese": ["résumé voice"]
+    },
+    {
+      "id": "vidette",
+      "family": "agency",
+      "displayName": "Vidette (public Agency desk)",
+      "registers": {
+        "agencyAudit": "agency/agents/Vidette.md",
+        "agencyStudioShared": "agency/docs/STUDIO-VOICE.md"
+      }
+    },
+    {
+      "id": "support-desk",
+      "family": "ops",
+      "displayName": "Support Desk (example)",
+      "card": "characters/ops.example.md",
+      "registers": { "supportChat": "characters/ops.example.md" },
+      "notThese": ["role-play", "brand marketing"]
+    }
+  ]
+}

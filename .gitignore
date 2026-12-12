@@ -1,0 +1,80 @@
+# This repo is public. Rule: your own voices stay on your machine; only *.example files and
+# generic docs are tracked. Check before every push:  node scripts/check-public.mjs
+
+# Local-only folders. Never pushed.
+/private/
+/storage/
+/Plans/
+/.users/
+/notes/
+.memory/
+
+# Your real voices. Copy an .example file, drop ".example" from its name, and fill it in.
+/registry.json
+/characters/**
+!/characters/*.example.md
+
+# Docs are opt-in: anything new here stays local until it is listed.
+/docs/**
+!/docs/REGISTERS.md
+!/docs/SPOKEN-VOICE.md
+
+# Scripts are opt-in too.
+/scripts/**
+!/scripts/check-public.mjs
+!/scripts/check-registry.mjs
+!/scripts/restore-voice-clip.py
+!/scripts/build-voice-reference.py
+!/scripts/normalize-clone-renders.py
+
+# Localized overlays of any tracked file
+*.local.*
+dev-log-*.yaml
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*.json
+*.db
+
+# Media and exports. A voice sample is biometric data.
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+*.mp4
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.zip
+
+# Agents: one tracked command in .claude/commands/. Generated copies are per machine.
+.codex/
+.agents/
+.cursor/
+/.claude/*
+!/.claude/commands/
+/.claude/commands/*
+!/.claude/commands/voice-design.md
+
+# OS, editor, generated
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.code-workspace
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.log
+logs/
