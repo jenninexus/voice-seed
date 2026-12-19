@@ -13,12 +13,32 @@
 
 A résumé, a Patreon post and a Discord character should not sound the same. Voice Seed is a small map that says which voice belongs to which kind of writing, and which file owns it. Your private details stay in your own files.
 
-| You write | Its voice lives in |
-|---|---|
-| Résumés and letters | Your PDF Designer profile |
-| Patreon, Discord and news posts | Your brand's format file |
-| Bot greetings | Your bot's `greeting.md` |
-| AI agent chat | The agent's own page in Agency |
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left" width="32%">You write</th>
+      <th align="left" width="68%">Its voice lives in</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Résumés and letters</td>
+      <td>Your PDF Designer profile</td>
+    </tr>
+    <tr>
+      <td>Patreon, Discord and news posts</td>
+      <td>Your brand's format file</td>
+    </tr>
+    <tr>
+      <td>Bot greetings</td>
+      <td>Your bot's <code>greeting.md</code></td>
+    </tr>
+    <tr>
+      <td>AI agent chat</td>
+      <td>The agent's own page in Agency</td>
+    </tr>
+  </tbody>
+</table>
 
 ## Quick start
 
@@ -43,12 +63,32 @@ tools for designing a voice, with the license and consent checks to make first.
 
 ## Works well with
 
-| Seed | Together |
-|---|---|
-| [Agency](https://github.com/jenninexus/agency) | Give each AI agent its own way of speaking. |
-| [Bot Seed](https://github.com/jenninexus/bot-seed) | Write a greeting that sounds like your community. |
-| [PDF Designer](https://github.com/jenninexus/pdf-designer) | Write résumés and letters in the right voice. |
-| [Theme Designer](https://github.com/jenninexus/theme-designer) | Does for your colors what Voice Seed does for your words. |
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left" width="32%">Seed</th>
+      <th align="left" width="68%">Together</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://github.com/jenninexus/agency">Agency</a></td>
+      <td>Give each AI agent its own way of speaking.</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/jenninexus/bot-seed">Bot Seed</a></td>
+      <td>Write a greeting that sounds like your community.</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/jenninexus/pdf-designer">PDF Designer</a></td>
+      <td>Write résumés and letters in the right voice.</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/jenninexus/theme-designer">Theme Designer</a></td>
+      <td>Does for your colors what Voice Seed does for your words.</td>
+    </tr>
+  </tbody>
+</table>
 
 See all seven on the [public seed network](https://github.com/jenninexus#public-seed-network). Each one works on its own.
 
