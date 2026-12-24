@@ -1,6 +1,21 @@
 # This repo is public. Rule: your own voices stay on your machine; only *.example files and
 # generic docs are tracked. Check before every push:  node scripts/check-public.mjs
 
+# Everything at the top level is local unless it is listed here.
+/*
+!/.claude/
+!/.env.example
+!/.gitignore
+!/AGENTS.md
+!/CLAUDE.md
+!/LICENSE
+!/README.md
+!/registry.example.json
+!/characters/
+!/docs/
+!/scripts/
+!/templates/
+
 # Local-only folders. Never pushed.
 /private/
 /storage/
@@ -18,6 +33,13 @@
 /docs/**
 !/docs/REGISTERS.md
 !/docs/SPOKEN-VOICE.md
+
+# Templates: only blank starters. A filled-in copy stays local.
+/templates/**
+!/templates/*.seed.md
+!/templates/*.seed.json
+!/templates/*.example.md
+!/templates/*.example.json
 
 # Scripts are opt-in too.
 /scripts/**

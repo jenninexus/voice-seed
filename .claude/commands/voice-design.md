@@ -27,10 +27,10 @@ file. A fresh clone has none.
 
 With no argument, list the registers and the names in the map, then ask which one.
 
-## House style
+## House style (every register)
 
+- **Never use em dashes (`—`) or AI-identifying syntax** (ASCII hyphens `-` only; no stock AI filler like "delve", "leverage", "ensure", "seamless", "tapestry", "testament"; no "not just X, it's Y").
 - Plain verbs and concrete nouns. Name the thing and link the proof.
-- Avoid em dashes, stock AI phrasing and "not just X, it's Y".
 - Keep quoted text exactly as written.
 
 ## Stop and ask
