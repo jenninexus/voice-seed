@@ -29,7 +29,7 @@ With no argument, list the registers and the names in the map, then ask which on
 
 ## House style (every register)
 
-- **Never use em dashes (`—`) or AI-identifying syntax** (ASCII hyphens `-` only; no stock AI filler like "delve", "leverage", "ensure", "seamless", "tapestry", "testament"; no "not just X, it's Y").
+- **Never use em dashes (`—`), middots (`·`), or AI-identifying syntax** in any blog, news, social, website, or client copy. Use plain ASCII hyphens (`-`) or pipes (`|`) instead. No stock AI filler like "delve", "leverage", "ensure", "seamless", "tapestry", "testament"; no "not just X, it's Y".
 - Plain verbs and concrete nouns. Name the thing and link the proof.
 - Keep quoted text exactly as written.
 
